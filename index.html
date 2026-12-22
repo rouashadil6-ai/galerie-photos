@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galerie de photos interactive</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body onload="ajouterTabindex()">
+  <main>
+    <h1>Galerie de photos interactive</h1>
+    <div id="image">Survolez une photo ou sélectionnez-la avec la touche Tab.</div>
+    <div class="galerie">
+      <img class="vignette" src="https://picsum.photos/id/237/600/400" alt="Chiot noir assis sur un plancher en bois" width="600" height="400"
+           onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="vignette" src="https://picsum.photos/id/1025/600/400" alt="Carlin enveloppé dans une couverture" width="600" height="400"
+           onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="vignette" src="https://picsum.photos/id/1015/600/400" alt="Rivière au fond d’une vallée entourée de falaises" width="600" height="400"
+           onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="vignette" src="https://picsum.photos/id/1018/600/400" alt="Paysage de montagnes sous un ciel nuageux" width="600" height="400"
+           onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="vignette" src="https://picsum.photos/id/1040/600/400" alt="Château entouré d’arbres" width="600" height="400"
+           onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="vignette" src="https://picsum.photos/id/1074/600/400" alt="Lionne au repos" width="600" height="400"
+           onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    </div>
+  </main>
+</body>
+</html>
